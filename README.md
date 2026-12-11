@@ -62,6 +62,7 @@ Welcome to the ultimate curated directory of **B2B lead intelligence and data en
 | **[UpLead](https://www.uplead.com/)** 📈 | UpLead LLC | ~$60 Million valuation (Private, ~$12M ARR) | **$99/month** (Essentials plan: 170 credits/month) | **7-day free trial** (5 free verified download credits included) | **95% Data Accuracy Guarantee** — Real-time email verification, firmographic filters, technographics, and CRM direct integration. |
 | **[LeadIQ](https://leadiq.com/)** ⚡ | LeadIQ, Inc. | ~$50 Million valuation (Private) | **$39/user/month** (Essential plan, billed annually) | **Free forever plan: 20 verified email credits and 10 mobile credits per month** | **Prospecting & Workflow Automation** — Fast LinkedIn lead capture, one-click enrichment, and automated syncing to Salesforce and Outreach. |
 | **[Kaspr](https://www.kaspr.io/)** 🇪🇺 | Kaspr (Acquired by Cognism) | ~$30 Million valuation (Cognism sub.) | **$49/user/month** (Starter plan, billed annually) | **Free forever plan: 5 phone credits and 5 direct email credits per month** | **European LinkedIn Prospecting Specialist** — Chrome extension for discovering direct dials, verified emails, and B2B contact info in EMEA. |
+| **[Leadsets](https://www.leadsets.ai/)** | Leadsets | Undisclosed (private) | **$29/month** | **Free plan: 1,000 enrichments plus 100 search records, no card** | **B2B Data for AI Agents** — People and company search, enrichment and work-email verification over a remote MCP server and REST API. |
 
 ---
 
